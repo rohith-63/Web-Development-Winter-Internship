@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div id="title">
       <h1>Rohith Veera | Portfolio</h1>
+      <button id="themeToggle" type="button">Dark mode</button>
     </div>
-    <!-- Header -->
     <header id="container">
       <div id="container1">
         <h1>Rohith Veera</h1>
         <h2>Frontend Developer | Python | Data Analyst</h2>
       </div>
       <div id="container2">
-        <img src="" alt="Profile Picture" />
+        <img src="profile.png" alt="Profile Picture" />
       </div>
     </header>
-    <!-- Navigation -->
     <nav id="navs">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -42,7 +42,6 @@
         effective digital solutions.
       </p>
     </section>
-
     <section id="skills">
       <h2>Skills</h2>
       <ul>
@@ -53,7 +52,6 @@
         <li>Basic Java</li>
       </ul>
     </section>
-
     <section id="projects">
       <h2>Projects</h2>
       <p>Here are some of the projects I have worked on:</p>
@@ -63,10 +61,9 @@
         <h3>Project 3</h3>
       </div>
     </section>
-
     <section id="contact">
       <h2>Contact</h2>
-      <form>
+      <form novalidate>
         <label id="name">Name:</label><br />
         <input
           type="text"
@@ -74,13 +71,15 @@
           placeholder="Enter your name"
           required
         /><br />
-        <label id="email">Email:</label><br />
+        <label id="email" for="emailInput">Email:</label><br />
         <input
           type="email"
+          id="emailInput"
           name="email"
           placeholder="Enter your email"
           required
-        /><br />
+        />
+        <span id="emailError" class="error"></span>
         <label id="textarea">Message:</label><br />
         <textarea
           name="message"
@@ -88,7 +87,9 @@
           required
         ></textarea
         ><br />
+        <button type="submit">Send Message</button>
       </form>
     </section>
+    <button id="backToTop" type="button">Back to top</button>
   </body>
 </html>
