@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+    </style>
+  </head>
+  <body>
+    <div for="title" id="title">
+      <h1>Rohith Veera | Portfolio</h1>
+      <button id="themeToggle" type="button">Dark mode</button>
+    </div>
+    <header for="container" id="container">
+      <div for="container1" id="container1">
+        <h1>Rohith Veera</h1>
+        <h2>Frontend Developer | Python | Data Analyst</h2>
+      </div>
+      <div for="container2" id="container2">
+        <img src="image.png" alt="Profile Picture" loading="lazy" />
+      </div>
+    </header>
+    <main>
+      <nav for="navs" id="navs">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <section for="about" id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a motivated second-year B.Tech student with a strong interest in
+          front-end development and web technologies. I have knowledge of HTML,
+          CSS, JavaScript, Python, and basic Java, and I enjoy creating
+          responsive, accessible, and user-friendly web pages. I am eager to
+          explore new technologies, learn AI-driven development workflows, and
+          use AI tools responsibly to improve coding, debugging, and
+          problem-solving. I believe in continuous learning, improving my
+          technical skills, and building practical projects that solve
+          real-world problems. My goal is to grow as a developer and contribute
+          to creating innovative and effective digital solutions.
+        </p>
+      </section>
+      <section for="skills" id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Basic Java</li>
+        </ul>
+      </section>
+      <section for="projects" id="projects">
+        <h2>Projects</h2>
+        <p>Here are some of the projects I have worked on:</p>
+        <div for="card1" id="card1">
+          <h3>Project 1</h3>
+          <h3>Project 2</h3>
+          <h3>Project 3</h3>
+        </div>
+      </section>
+    </main>
+
+    <section for="contact" id="contact">
+      <h2>Contact</h2>
+      <form novalidate>
+        <label for="name" id="name">Name:</label><br />
+        <input
+          type="text"
+          name="name"
+          placeholder="Enter your name"
+          required
+        /><br />
+        <label for="email" id="email" for="emailInput">Email:</label><br />
+        <input
+          type="email"
+          id="emailInput"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+        <span for="emailError" id="emailError" class="error"></span>
+        <label for="message" id="message">Message:</label><br />
+        <textarea
+          name="message"
+          placeholder="Enter your message"
+          required
+        ></textarea
+        ><br />
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <button for="backToTop" id="backToTop" type="button">Back to top</button>
+  </body>
+</html>
